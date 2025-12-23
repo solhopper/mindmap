@@ -1,0 +1,8 @@
+Mind Map on Sol – Privacy Policy
+
+We do not collect or share personal information.
+The app uses a Web3 wallet only for authentication; no accounts or passwords are created.
+We do not sell, share, or disclose user data to third parties.
+The app does not request sensitive device permissions.
+
+If third-party services (such as analytics or infrastructure providers) are used, their respective privacy policies apply.
